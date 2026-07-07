@@ -145,11 +145,11 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="..\OpenGl_Stutf\Library\glad.c" />
-    <ClCompile Include="C3_Exercise_16_Load3DModel_Task1.cpp" />
+    <ClCompile Include="EjercicioPractica.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="shaders\shader_exercise16_mloading.fs" />
-    <None Include="shaders\shader_exercise16_mloading.vs" />
+    <None Include="shaders\shader_industria4.0yMetaverso.fs" />
+    <None Include="shaders\shader_industria4.0yMetaverso.vs" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

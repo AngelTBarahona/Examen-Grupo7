@@ -24,15 +24,15 @@
     <ClCompile Include="..\OpenGl_Stutf\Library\glad.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C3_Exercise_16_Load3DModel_Task1.cpp">
+    <ClCompile Include="EjercicioPractica.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <None Include="shaders\shader_exercise16_mloading.fs">
+    <None Include="shaders\shader_industria4.0yMetaverso.fs">
       <Filter>Source Files\shader</Filter>
     </None>
-    <None Include="shaders\shader_exercise16_mloading.vs">
+    <None Include="shaders\shader_industria4.0yMetaverso.vs">
       <Filter>Source Files\shader</Filter>
     </None>
   </ItemGroup>
