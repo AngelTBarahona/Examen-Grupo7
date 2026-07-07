@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OpenGl/OpenGl.vcxproj" Id="c12ff228-fccb-43a5-bdbf-ceafb814d30a" />
+</Solution>
