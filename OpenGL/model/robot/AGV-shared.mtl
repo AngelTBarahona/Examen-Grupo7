@@ -1,0 +1,14 @@
+# Blender 3.4.1 MTL File: 'AGV-shared.blend'
+# www.blender.org
+
+newmtl AGVTexture
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd AGVTexture_BaseColor.png
+map_Ns AGVTexture_Roughness.png
+map_refl AGVTexture_Metallic.png
+map_Ke AGVTexture_Emission.png
+map_Bump -bm 1.000000 AGVTexture_Normal.png
