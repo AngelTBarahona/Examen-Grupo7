@@ -1,0 +1,38 @@
+﻿  glad.c
+  EjercicioPractica.cpp
+C:\Users\USUARIO\source\repos\Examen-Grupo7\OpenGl_Stutf\include\learnopengl\shader.h(55,40): warning C4101: 'e': variable local sin referencia
+  (compilando archivo de origen "EjercicioPractica.cpp")
+  
+C:\Users\USUARIO\source\repos\Examen-Grupo7\OpenGl_Stutf\include\learnopengl\mesh.h(84,50): warning C4267: 'argumento': conversión de 'size_t' a 'GLsizei'; posible pérdida de datos
+  (compilando archivo de origen "EjercicioPractica.cpp")
+  
+C:\Users\USUARIO\Source\Repos\Examen-Grupo7\OpenGL\EjercicioPractica.cpp(118,28): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\USUARIO\Source\Repos\Examen-Grupo7\OpenGL\EjercicioPractica.cpp(560,17): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\USUARIO\Source\Repos\Examen-Grupo7\OpenGL\EjercicioPractica.cpp(561,17): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\USUARIO\Source\Repos\Examen-Grupo7\OpenGL\EjercicioPractica.cpp(565,19): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\USUARIO\Source\Repos\Examen-Grupo7\OpenGL\EjercicioPractica.cpp(566,19): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\USUARIO\Source\Repos\Examen-Grupo7\OpenGL\EjercicioPractica.cpp(568,13): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\USUARIO\Source\Repos\Examen-Grupo7\OpenGL\EjercicioPractica.cpp(569,13): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\USUARIO\Source\Repos\Examen-Grupo7\OpenGL\EjercicioPractica.cpp(577,31): warning C4244: 'argumento': conversión de 'double' a 'float'; posible pérdida de datos
+glfw3.lib(init.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(init.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(monitor.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(monitor.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(window.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(window.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(input.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(input.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(context.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(context.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(win32_time.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(win32_time.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(win32_thread.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(win32_thread.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(platform.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(platform.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(vulkan.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(vulkan.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(win32_init.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(win32_init.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(null_init.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(null_init.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(win32_module.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(win32_module.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(win32_monitor.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(win32_monitor.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(win32_window.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(win32_window.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(win32_joystick.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(win32_joystick.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(wgl_context.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(wgl_context.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(egl_context.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(egl_context.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(osmesa_context.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(osmesa_context.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(null_monitor.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(null_monitor.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(null_window.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(null_window.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+glfw3.lib(null_joystick.obj) : warning LNK4099: no se encontró PDB 'glfw3.pdb' con 'glfw3.lib(null_joystick.obj)' o en 'C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\glfw3.pdb'; se vinculará el objeto sin tener en cuenta información de depuración
+  OpenGl.vcxproj -> C:\Users\USUARIO\source\repos\Examen-Grupo7\x64\Debug\OpenGl.exe
